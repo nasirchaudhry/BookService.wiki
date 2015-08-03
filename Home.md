@@ -3,9 +3,13 @@ Welcome to the BookService wiki!
 ## Unit 3 -- Lab 01
 
 What’s different in the routing between this application and the previous application?
+
 In Web API route processing the URLs map to a controller, and then to the action which matches the HTTP verb of the request and the most parameters of the request is selected. The Action methods defined in the API controller must either have the HTTP action verbs (GET, POST, PUT, DELETE) or have one of the HTTP action verbs as a prefix for the Actions methods name.
+
 In Asp.Net MVC route processing the URLs map to a controller, and then to the action which matches the HTTP verb of the request and the most parameters of the request is selected. The Action methods defined in the MVC controller do not have HTTP action verbs as a prefix for the Actions methods but they have name like as normal method.
+
 Which region did you select for hosting your application?
+
 Local host project folder.
 
 ## Unit 3 -- Lab 02
