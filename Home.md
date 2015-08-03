@@ -1,0 +1,23 @@
+Welcome to the BookService wiki!
+
+## Unit 3 -- Lab 01
+
+What’s different in the routing between this application and the previous application?
+In Web API route processing the URLs map to a controller, and then to the action which matches the HTTP verb of the request and the most parameters of the request is selected. The Action methods defined in the API controller must either have the HTTP action verbs (GET, POST, PUT, DELETE) or have one of the HTTP action verbs as a prefix for the Actions methods name.
+In Asp.Net MVC route processing the URLs map to a controller, and then to the action which matches the HTTP verb of the request and the most parameters of the request is selected. The Action methods defined in the MVC controller do not have HTTP action verbs as a prefix for the Actions methods but they have name like as normal method.
+Which region did you select for hosting your application?
+Local host project folder.
+
+## Unit 3 -- Lab 02
+ 
+What are the names of your controller methods?
+We have two controllers named AuthorsController and BookServiceContext:
+* AuthorsController defines a Web API controller. The controller implements the REST API that clients use to perform CRUD operations on the list of authors. 
+* BookServiceContext manages entity objects during run time, which includes populating objects with data from a database, change tracking, and persisting data to the database. It inherits from DbContext. 
+
+How many tables will your database contain? 
+Our database will contain two tables.
+
+What model types did you create, and what do they store? 
+We created two models named: Author and Book. 
+Entity Framework will use these models to create database tables. For each model, the Id property will become the primary key column of the database table. Author table will store the name of the Author whereas Book table will store the Title, Year, Price and Genre of the book.
