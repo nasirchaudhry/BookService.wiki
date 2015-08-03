@@ -15,13 +15,16 @@ Local host project folder.
 ## Unit 3 -- Lab 02
  
 What are the names of your controller methods?
+
 We have two controllers named AuthorsController and BookServiceContext:
 * AuthorsController defines a Web API controller. The controller implements the REST API that clients use to perform CRUD operations on the list of authors. 
 * BookServiceContext manages entity objects during run time, which includes populating objects with data from a database, change tracking, and persisting data to the database. It inherits from DbContext. 
 
-How many tables will your database contain? 
+How many tables will your database contain?
+ 
 Our database will contain two tables.
 
-What model types did you create, and what do they store? 
+What model types did you create, and what do they store?
+
 We created two models named: Author and Book. 
 Entity Framework will use these models to create database tables. For each model, the Id property will become the primary key column of the database table. Author table will store the name of the Author whereas Book table will store the Title, Year, Price and Genre of the book.
