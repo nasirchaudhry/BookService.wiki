@@ -41,5 +41,5 @@ Seed is the method we use to add initial data.
 
 (3) How do you make sure you don’t add the data twice?
 
-To make sure that we don’t duplicate the data we use unique key in our case it is a primary key.
+To make sure that we don’t duplicate the data we use add or update method.
 
