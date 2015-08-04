@@ -25,3 +25,14 @@ Click handler: "click: $parent.getBookDetail".
 (3) When does the application load the book details? What action triggers the loading?
 
 By clicking on details load the book details and click handler action triggers the loading.
+
+## Unit 3 – Lab 09
+
+(1) How does KO create a new book object to bind to the form elements?
+
+
+(2) How does that object get sent to the server?
+
+
+(3) What Http Verb is used to communicate with the server?
+
